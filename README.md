@@ -1,1 +1,0 @@
-# blitz-umzug-kassel
